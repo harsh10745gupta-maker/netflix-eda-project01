@@ -17,4 +17,4 @@ Exploratory Data Analysis (EDA) and visual storytelling project completed for th
 Python | Pandas | NumPy | Matplotlib | Seaborn | Google Colab
 
 ## Links
-- **Google Colab Notebook:** PASTE_YOUR_COLAB_LINK_HERE
+- **Google Colab Notebook:** https://colab.research.google.com/drive/1yyrnRuo7nFUoS558OilgnoLGXkqNA14E?usp=sharing
